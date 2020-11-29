@@ -18,13 +18,13 @@ About calculation of analemma
 Orbital elements of planets
 
 ## Terminology
-analemma & mdash; アナレンマ
-celestial hemisphere &mdash; 北天 (northern ...), 南天 (southern ...)
-constellation &mdash; 星座
-ecliptic &mdash; 黄道
-equator &mdash; 赤道
-horizon &mdash; 地平線
-mean time &mdash; 平均時
-planispher &mdash; 星座早見盤
-sidereal time &mdash; 恒星時
-solar time &mdash; 太陽時
+* analemma &mdash; アナレンマ
+* celestial hemisphere &mdash; 北天 (northern ...), 南天 (southern ...)
+* constellation &mdash; 星座
+* ecliptic &mdash; 黄道
+* equator &mdash; 赤道
+* horizon &mdash; 地平線
+* mean time &mdash; 平均時
+* planispher &mdash; 星座早見盤
+* sidereal time &mdash; 恒星時
+* solar time &mdash; 太陽時
